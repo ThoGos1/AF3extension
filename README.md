@@ -64,6 +64,7 @@ It stops when your quota is used up or after three failures in a row. Jobs it co
 ### Job list: contents
 
 An extra column shows everything besides the protein chains, for example `DNA ×2`, `ATP` or `Mg²⁺`. Modifications are grouped into symbols; hover over one for the exact name.
+Some of which include:
 
 | Symbol | Meaning | Symbol | Meaning |
 |---|---|---|---|
@@ -76,7 +77,6 @@ An extra column shows everything besides the protein chains, for example `DNA ×
 | **O** | Oxidation | **Su** | Succinimide |
 | **NO** | Nitrosylation | **Ψ** | Pseudouridine |
 | **NH₂** | Amidation | **Ab** | Abasic site |
-| **Lip** | Lipidation | | |
 
 ### Job list: scores
 
